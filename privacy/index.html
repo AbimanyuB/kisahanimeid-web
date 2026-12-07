@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kebijakan Privasi (Privacy Policy) — KisahAnimeID</title>
+  <meta
+    name="description"
+    content="Kebijakan Privasi resmi situs dan sistem publikasi internal channel YouTube @KisahAnimeID, termasuk kepatuhan terhadap Google API Services User Data Policy dan YouTube API Services."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>KisahAnimeID</span>
+      </a>
+      <nav class="site-nav" aria-label="Navigasi utama">
+        <a class="nav-link" href="/">Beranda</a>
+        <a class="nav-link" href="/privacy" aria-current="page">Privasi</a>
+        <a class="nav-link" href="/terms">Ketentuan</a>
+        <a
+          class="btn btn-primary btn-sm header-cta"
+          href="https://www.youtube.com/@KisahAnimeID"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Tonton di YouTube
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="legal-hero">
+      <div class="container container--prose">
+        <p class="eyebrow">Dokumen Resmi • @KisahAnimeID</p>
+        <h1 class="legal-title">Kebijakan Privasi (Privacy Policy)</h1>
+        <p class="legal-subtitle">
+          Penjelasan transparan mengenai pengelolaan data pengunjung situs web dan penggunaan
+          YouTube API Services untuk channel resmi <strong>@KisahAnimeID</strong>.
+        </p>
+        <p class="legal-updated">Terakhir diperbarui: 7 Desember 2026</p>
+      </div>
+    </section>
+
+    <article class="prose">
+      <div class="container container--prose">
+        <div class="notice-box">
+          <strong>Ringkasan Singkat (Summary):</strong> Situs web <strong>KisahAnimeID</strong> bersifat
+          statis dan tidak mengumpulkan, menyimpan, atau menjual data pribadi pengunjung. Integrasi
+          <strong>YouTube Data API v3</strong> hanya digunakan secara internal oleh pemilik channel
+          <strong>@KisahAnimeID</strong> untuk mengunggah video, thumbnail, metadata, dan subtitle (CC).
+        </div>
+
+        <h2>1. Informasi yang Kami Kumpulkan (Information We Collect)</h2>
+        <p>
+          Situs web publik KisahAnimeID tidak menyediakan formulir pendaftaran akun pengguna,
+          tidak meminta informasi identitas pribadi (PII) dari pengunjung, dan tidak memasang
+          cookie pelacakan iklan pihak ketiga.
+        </p>
+        <p>
+          Penyedia hosting (Vercel) dapat secara otomatis mencatat log teknis standar server
+          (seperti alamat IP, jenis peramban, dan waktu akses) semata-mata untuk keamanan jaringan
+          dan keandalan layanan sesuai kebijakan privasi penyedia infrastruktur tersebut.
+        </p>
+
+        <h2>2. Penggunaan YouTube API Services &amp; Google OAuth</h2>
+        <p>
+          Alat publikasi internal KisahAnimeID memanfaatkan <strong>YouTube Data API v3</strong>
+          melalui autentikasi OAuth 2.0 milik pemilik channel untuk:
+        </p>
+        <ul>
+          <li>
+            Mengunggah berkas video (Long-form dan YouTube Shorts) beserta judul, deskripsi,
+            tag, kategori, status privasi, dan jadwal tayang (<code>youtube.upload</code>).
+          </li>
+          <li>
+            Memasang thumbnail kustom dan mengunggah berkas subtitle / closed captions (<code>.srt</code>)
+            pada video milik channel <strong>@KisahAnimeID</strong> (<code>youtube.force-ssl</code>).
+          </li>
+        </ul>
+        <p>
+          Aplikasi ini <strong>tidak</strong> mengakses, mengumpulkan, menyimpan, atau membagikan
+          data akun Google milik pihak ketiga atau pengunjung situs.
+        </p>
+
+        <h2>3. Kepatuhan Google API Services User Data Policy (Limited Use)</h2>
+        <p>
+          Penggunaan dan transfer informasi yang diterima dari Google APIs oleh KisahAnimeID
+          sepenuhnya mematuhi
+          <a
+            href="https://developers.google.com/terms/api-services-user-data-policy"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Google API Services User Data Policy</a>,
+          termasuk persyaratan <strong>Limited Use</strong>.
+        </p>
+        <p>
+          Layanan kami juga tunduk pada
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+            Kebijakan Privasi Google (Google Privacy Policy)
+          </a>
+          dan
+          <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">
+            Persyaratan Layanan YouTube (YouTube Terms of Service)
+          </a>.
+        </p>
+
+        <h2>4. Penyimpanan, Keamanan, &amp; Pencabutan Akses (Data Retention &amp; Revocation)</h2>
+        <p>
+          Token OAuth 2.0 milik pemilik channel disimpan secara lokal di lingkungan produksi pribadi
+          (tidak pernah dipublikasikan ke repositori publik) dan hanya digunakan saat menjalankan
+          perintah unggah video resmi.
+        </p>
+        <p>
+          Pemilik akun Google dapat mencabut izin akses aplikasi ini kapan saja melalui halaman
+          <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">
+            Google Security Settings (myaccount.google.com/permissions)
+          </a>. Setelah akses dicabut, seluruh token lokal akan dihapus secara permanen.
+        </p>
+
+        <h2>5. Tautan ke Situs Pihak Ketiga (Third-Party Links)</h2>
+        <p>
+          Situs ini memuat tautan menuju platform eksternal, khususnya channel resmi kami di
+          <a href="https://www.youtube.com/@KisahAnimeID" target="_blank" rel="noopener noreferrer">
+            YouTube (@KisahAnimeID)
+          </a>.
+          Kami tidak bertanggung jawab atas praktik privasi situs pihak ketiga di luar kendali kami.
+        </p>
+
+        <h2>6. Perubahan Kebijakan &amp; Kontak (Updates &amp; Contact)</h2>
+        <p>
+          Kebijakan Privasi ini dapat diperbarui sewaktu-waktu untuk menyesuaikan perubahan layanan
+          atau regulasi yang berlaku. Tanggal pembaruan terbaru akan selalu ditampilkan di bagian atas
+          halaman ini.
+        </p>
+        <p>
+          Untuk pertanyaan terkait privasi atau permintaan penghapusan data, silakan hubungi pengelola
+          channel melalui halaman resmi
+          <a href="https://www.youtube.com/@KisahAnimeID" target="_blank" rel="noopener noreferrer">
+            youtube.com/@KisahAnimeID
+          </a>.
+        </p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 KisahAnimeID. Seluruh hak cipta dilindungi.</p>
+      <div class="footer-links">
+        <a href="/">Beranda</a>
+        <a href="https://www.youtube.com/@KisahAnimeID" target="_blank" rel="noopener noreferrer">
+          YouTube @KisahAnimeID
+        </a>
+        <a href="/terms">Ketentuan Layanan (/terms)</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
